@@ -1,0 +1,20 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="50" height="50" rx="12" fill="#FAFAFA"/>
+
+<!-- Cloud back bumps -->
+<ellipse cx="14.5" cy="30" rx="7" ry="6.5" fill="#7c3aed"/>
+<ellipse cx="35.5" cy="30" rx="7" ry="6.5" fill="#7c3aed"/>
+
+<!-- Cloud top bumps -->
+<ellipse cx="18" cy="26.5" rx="6.5" ry="6" fill="#7c3aed"/>
+<ellipse cx="25" cy="23.5" rx="7.5" ry="7.5" fill="#7c3aed"/>
+<ellipse cx="32" cy="25.5" rx="6.5" ry="6.5" fill="#7c3aed"/>
+
+<!-- Cloud body fill -->
+<rect x="7.5" y="28" width="35" height="9" fill="#7c3aed"/>
+<rect x="7.5" y="34" width="35" height="3" rx="2" fill="#7c3aed"/>
+
+<!-- Lightning bolt -->
+<path d="M27.2 24.5 L23.5 31 L26.2 31 L22.8 38 L31.5 29.5 L27.8 29.5 Z" fill="#fde68a"/>
+
+</svg>
